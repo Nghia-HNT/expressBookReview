@@ -1,0 +1,15 @@
+$ curl -L https://api.github.com/repos/CTMT1406/expressBookReview
+{
+  "id": 123456789,
+  "name": "expressBookReview",
+  "full_name": "CTMT1406/expressBookReview",
+  "private": false,
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/expressBookReview"
+  },
+  "source": {
+    "full_name": "ibm-developer-skills-network/expressBookReview"
+  },
+  "html_url": "https://github.com/YOUR_GITHUB_USERNAME/expressBookReview"
+}
